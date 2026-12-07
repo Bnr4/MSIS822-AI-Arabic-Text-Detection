@@ -1,0 +1,2 @@
+model,features,selected_on_validation,accuracy,precision_macro,recall_macro,f1_macro,roc_auc
+bert_mlp,bert_mlp,True,0.9838431372549019,0.9712930841056974,0.9787254901960785,0.9749531017929975,0.9979164936562861

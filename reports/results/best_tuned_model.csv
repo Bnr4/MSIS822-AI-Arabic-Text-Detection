@@ -1,0 +1,2 @@
+model,features,C,accuracy,precision_macro,recall_macro,f1_macro
+linear_svm,extended_hybrid,0.1,0.9852498017446472,0.9714268802681181,0.9833465503568597,0.9772421762885728

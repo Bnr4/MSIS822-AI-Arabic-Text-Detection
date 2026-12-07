@@ -12,3 +12,19 @@ models/*
 
 .env
 *.pyc
+# Phase 4 temporary archives
+phase4_splits.zip
+phase4_outputs.zip
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Notebook backups
+*.ipynb.bak
+
+# Raw text error analysis exports
+reports/comprehensive/error_analysis/false_negatives.csv
+reports/comprehensive/error_analysis/false_positives.csv
+reports/comprehensive/error_analysis/misclassified_samples.csv

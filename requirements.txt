@@ -12,3 +12,7 @@ arabic-reshaper
 python-bidi
 ipykernel
 ipython
+# Phase 4 - BERT
+torch
+transformers
+tqdm
