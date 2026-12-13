@@ -1,0 +1,6 @@
+﻿feature,coefficient,feature_type,absolute_importance,direction
+word_frequency_entropy,-0.4364387349603268,Assigned,0.4364387349603268,Human
+function_words_count,-0.11558470507567487,Assigned,0.11558470507567487,Human
+short_word_ratio,-0.09359156896056896,Assigned,0.09359156896056896,Human
+letter_ratio,0.08207814868852163,Assigned,0.08207814868852163,AI
+double_quotes_count,-0.006983209647472985,Assigned,0.006983209647472985,Human

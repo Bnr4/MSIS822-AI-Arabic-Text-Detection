@@ -1,0 +1,13 @@
+﻿feature,coefficient,feature_type,absolute_importance,direction
+avg_sentence_length_words,-0.5909785773864187,Linguistic,0.5909785773864187,Human
+word_count,0.47669427562079425,Linguistic,0.47669427562079425,AI
+word_frequency_entropy,-0.4364387349603268,Assigned,0.4364387349603268,Human
+type_token_ratio,0.13159732400296376,Linguistic,0.13159732400296376,AI
+function_words_count,-0.11558470507567487,Assigned,0.11558470507567487,Human
+short_word_ratio,-0.09359156896056896,Assigned,0.09359156896056896,Human
+letter_ratio,0.08207814868852163,Assigned,0.08207814868852163,AI
+function_word_ratio,0.07734859318542149,Linguistic,0.07734859318542149,AI
+diacritics_count,0.02041660916231809,Linguistic,0.02041660916231809,AI
+punctuation_count,0.012773408857132752,Linguistic,0.012773408857132752,AI
+double_quotes_count,-0.006983209647472985,Assigned,0.006983209647472985,Human
+avg_word_length,-0.00652428294009137,Linguistic,0.00652428294009137,Human
